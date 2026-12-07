@@ -1,0 +1,30 @@
+# Core Framework
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+langchain-google-genai
+langchain-mistralai
+langchain-text-splitters
+
+# Vector Database & Embeddings
+chromadb
+sentence-transformers
+torch
+torchvision
+
+# Document Loaders & Extractors
+pypdf
+youtube-transcript-api
+beautifulsoup4
+lxml
+
+# Data & Environment
+python-dotenv
+pandas
+numpy
+requests
+
+# UI App
+streamlit
